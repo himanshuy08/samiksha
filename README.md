@@ -85,7 +85,7 @@ Average across the 10 fields: 94.4% on the first run, 96.4% after the prompt fix
 
 **Caveat.** I tuned the prompt on the same 25 calls I score on, so the gain is real on this set but not proof of generalisation. A fresh set of labelled calls is the next test.
 
-The 9 remaining mistakes are in `output/mistakes.csv`: 4 sentiment, and one each for intent (an off-topic call called "enquiry"), doctor (Iyer spelt "Ayyar"), date (a weekday), and language.
+The 9 remaining mistakes are in `output/mistakes.csv`: 5 sentiment, and one each for intent (an off-topic call called "enquiry"), doctor (Iyer spelt "Ayyar"), date (a weekday), and language.
 
 ## Limitations
 

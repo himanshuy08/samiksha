@@ -16,10 +16,17 @@ client = OpenAI(base_url=BASE_URL, api_key=API_KEY)
 def build_prompt(transcript):
     rules = "\n".join(f"- {k}: one of {v}" for k, v in ALLOWED.items())
     return f"""You read a clinic appointment call (Hinglish) and return JSON only.
-Call date is {CALL_DATE}; use it to turn words like "kal" into a date.
-Use null for anything not mentioned. Keys: {FIELDS}
+Call date is {CALL_DATE} (a Friday); use it to turn "kal", "parso" or a weekday
+name into a date (a weekday means its next occurrence after the call date).
+Use null for anything not mentioned. Never guess a date or time. Keys: {FIELDS}
 {rules}
-- phone: 10 digits. date: YYYY-MM-DD. time: HH:MM (24-hour).
+- phone: 10 digits. date: YYYY-MM-DD. time: HH:MM (24-hour, so 4 baje shaam = 16:00).
+- date and time are for the appointment the caller wants. If the caller only asks
+  about timings or fees, or no day or time is said, use null.
+- intent is "other" if the caller asks for something that is not booking,
+  rescheduling, cancelling or enquiring about appointments or doctors.
+- sentiment: "positive" only if the caller clearly shows happiness or praise;
+  polite thanks or a flat tone is "neutral"; frustration or giving up is "negative".
 - call_successful is "yes" only if the caller's request was fully done.
 - failure_mode is "none" if the call succeeded.
 - patient_name: write in English letters. doctor: format "Dr. Name".

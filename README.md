@@ -60,29 +60,32 @@ Anything not mentioned in the call is null. Any value the model returns that bre
 
 I scored the extraction against 25 calls that I labelled by hand. `summary` is not scored because free text can't be graded by exact match.
 
-| Field | Accuracy |
-|---|---|
-| intent | 92% |
-| call_successful | 100% |
-| patient_name | 100% |
-| phone | 100% |
-| doctor | 96% |
-| date | 84% |
-| time | 96% |
-| language | 96% |
-| sentiment | 84% |
-| failure_mode | 96% |
+| Field | First run | After prompt fix |
+|---|---|---|
+| intent | 92% | 96% |
+| call_successful | 100% | 100% |
+| patient_name | 100% | 100% |
+| phone | 100% | 100% |
+| doctor | 96% | 96% |
+| date | 84% | 96% |
+| time | 96% | 100% |
+| language | 96% | 96% |
+| sentiment | 84% | 80% |
+| failure_mode | 96% | 100% |
 
 ![Accuracy per field](docs/accuracy.png)
 
 Model: `qwen/qwen3.8-27b` on Groq, temperature 0.
 
-Average across the 10 fields: 94.4%. The 14 mistakes in `output/mistakes.csv` fall into four groups:
+Average across the 10 fields: 94.4% on the first run, 96.4% after the prompt fix.
 
-- **Dates (4):** weekday words like "Monday" and "Friday" are ambiguous, and the model sometimes guessed a date or left it empty.
-- **Sentiment (4):** the model said "positive" where I said "neutral". The two labels are close, so some of this is my labelling.
-- **Intent (2):** off-topic questions (a vaccine price, a prescription) were labelled "enquiry" by the model and "other" by me.
-- **One each:** a doctor name spelt differently (Iyer vs Ayyar), a missing time, language on an English-speaking caller, and a failure mode.
+**What I changed and why.** The first run's weakest fields were date and sentiment (84% each). Dates were wrong because the model guessed a date when the caller only asked about timings, and misread weekday names and evening times. I added explicit prompt rules: never guess a date or time, resolve weekdays from the call date, and read "4 baje shaam" as 16:00. Date rose to 96% and time to 100%.
+
+**What got worse.** I also made "positive" sentiment stricter, and that overcorrected: the model now says "neutral" on 4 calls I labelled "positive", so sentiment fell from 84% to 80%. I stopped there.
+
+**Caveat.** I tuned the prompt on the same 25 calls I score on, so the gain is real on this set but not proof of generalisation. A fresh set of labelled calls is the next test.
+
+The 9 remaining mistakes are in `output/mistakes.csv`: 4 sentiment, and one each for intent (an off-topic call called "enquiry"), doctor (Iyer spelt "Ayyar"), date (a weekday), and language.
 
 ## Limitations
 

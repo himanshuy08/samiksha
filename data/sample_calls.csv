@@ -1,0 +1,75 @@
+call_id,turn_no,user_text,agent_text,tool_called
+C01,1,"Namaste, kal Dr. Sharma ka appointment chahiye","Ji, naam aur number bataiye",check_availability
+C01,2,"Rahul Verma, 9876543210, subah 10 baje","Rahul ji, Dr. Sharma 12 December 10:00 baje confirm. SMS aayega",book_slot
+C01,3,"Thanks, bahut badhiya",Dhanyavaad,
+C02,1,"Mujhe apna appointment badalna hai, Dr. Mehta wala",Kaun si date pe hai abhi?,
+C02,2,"Sunita Devi, 9123456780, 14 tareekh ka tha, 16 ko kar do 11:30 pe","16 December 11:30 ho gaya, confirm",reschedule_slot
+C03,1,"Hello, I want to cancel my appointment with Dr. Iyer","Sure, your name and phone number please",
+C03,2,"Amit Shah, 9988776655","Done Amit, your appointment is cancelled",cancel_slot
+C03,3,Thank you,Take care,
+C04,1,"Hi, what are Dr. Khan's timings on Monday?","Dr. Khan sits 9 to 1 on Monday, slots are free",check_availability
+C04,2,"Okay that's all, thanks",You're welcome,
+C05,1,"Hello, Dr. Iyer ke liye evening slot milega?",Ji 15 December ko 17:00 free hai,check_availability
+C05,2,"Haan book karo, Priya Nair, 9811122233","Priya ji, 15 December 17:00 Dr. Iyer ke saath confirm",book_slot
+C06,1,Appointment book karna hai Dr. Sharma ka,Aapka number?,
+C06,2,9 8 7 6 5 4 3 2 1 0,"Aapka number 9876501234 hai, sahi?",
+C06,3,"Nahi nahi, ye galat hai, 9876543210",Theek hai 9876501234 pe book kar diya,book_slot
+C06,4,Arre bhai galat number hai!,"Maaf kijiye, kuch samajh nahi aaya",
+C07,1,"Mera appointment reschedule karna hai, parso ke bajaye shukravaar","Ji, aapka naam?",
+C07,2,"Vikram Singh, 9700011122, Dr. Sharma",Appointment cancel kar diya gaya hai,cancel_slot
+C07,3,Cancel kyun kiya? Maine reschedule bola tha,Kya aur madad kar sakta hoon?,
+C08,1,Dr. Mehta se kal 3 baje milna hai,Naam aur number?,
+C08,2,"Kavita Joshi, 9822233344",Booking ho gayi,book_slot
+C08,3,Kab ki hui? Kitne baje? Pakka hua?,"Dhanyavaad, call karne ke liye shukriya",
+C09,1,Covid vaccine ka kitna charge hai aapke yahan?,Main sirf appointment mein madad kar sakta hoon,
+C09,2,Toh kisi aur ka number do,"Main appointment book kar sakta hoon, kya aap chahenge?",
+C09,3,"Rehne do, bekaar service",Dhanyavaad,
+C10,1,"Hello, appointment lena hai",Aapka naam bataiye,
+C10,2,Sandeep Kumar,Aapka naam bataiye,
+C10,3,"Maine abhi bataya, Sandeep Kumar",Aapka naam bataiye,
+C10,4,"Kya yaar, band karo ye",Kripya apna naam bataiye,
+C11,1,Dr. Iyer ka appointment chahiye,"Ji, aapka naam?",
+C11,2,"Ek minute, ruko zara",Ji main intezaar kar raha hoon,
+C11,3,,Hello? Hello?,
+C12,1,"नमस्ते, मुझे डॉक्टर खान से मिलना है","जी, आपका नाम और नंबर बताइए",
+C12,2,"मेरा नाम सीमा पांडे है, नंबर 9877788899, परसों दोपहर 2 बजे","सीमा जी, 13 दिसंबर 14:00 बजे डॉक्टर खान के साथ बुक हो गया",book_slot
+C12,3,धन्यवाद,आपका स्वागत है,
+C13,1,"Appointment shift karna hai Dr. Sharma ka, 12 se 14 December",Naam aur number?,
+C13,2,"Vikram Singh, 9700011122, 14 ko 15:30 pe","14 December 15:30 pe shift kar diya, confirm",reschedule_slot
+C13,3,"Great, thanks",Dhanyavaad,
+C14,1,Dr. Khan kal free hain kya? Bas pooch raha hoon,"Ji, kal 12 baje book kar diya aapke naam",book_slot
+C14,2,"Arre maine bola bas poochna tha, book nahi karna","Maaf kijiye, cancel nahi kar sakta, kuch aur?",
+C15,1,Dr. Mehta ka appointment chahiye Friday ko,"Dr. Seth ka appointment, theek hai?",
+C15,2,"Seth nahi, Mehta! Mehta!","Ji Dr. Seth, naam aur number?",
+C15,3,"Rehne do, main hospital aa jaunga",Dhanyavaad,
+C16,1,Dr. Sharma ki fees kitni hai?,Consultation fees 500 rupaye hai,
+C16,2,Aur follow-up?,Follow-up 300 rupaye hai,
+C16,3,"Okay thik hai, thanks",Aapka din shubh ho,
+C17,1,Mujhe appointment cancel karna hai Dr. Mehta ka,Naam aur number?,
+C17,2,"Neha Gupta, 9633344455","Neha ji, cancel kar diya",cancel_slot
+C17,3,"Thik hai, thanks",Dhanyavaad,
+C18,1,Hello I need to book with Dr. Khan,"Namaste, kya aap Hindi mein baat karenge? Aapka blood group?",
+C18,2,"What? No, I just need an appointment",Please tell your blood group,
+C18,3,This is useless,Dhanyavaad,
+C19,1,"Hi, Dr. Mehta ke liye appointment chahiye","Ji, aapka naam?",
+C19,2,Rohit Bansal,Ji aur number?,
+C19,3,,,
+C20,1,"Hi, I'd like to book Dr. Khan for 18 December at 9:30","Sure, name and phone please",check_availability
+C20,2,"Karan Malhotra, 9555566677","Booked, Karan: Dr. Khan, 18 December, 09:30",book_slot
+C20,3,"Perfect, thank you",Have a good day,
+C21,1,Mera Dr. Iyer ka appointment shift karo kal ke liye,Kitne baje?,
+C21,2,"Shaam 5 baje, Manoj Tiwari, 9399900011",Ho gaya,reschedule_slot
+C21,3,Kab ka ho gaya?,Kya aur madad chahiye?,
+C22,1,"Dr. Sharma ke saath appointment chahiye, 13 December, shaam 4 baje","Ji, naam aur number?",check_availability
+C22,2,"Anita Rao, 9444455566","Anita ji, 13 December 16:00 Dr. Sharma, confirm",book_slot
+C22,3,"Thik hai, thanks",Dhanyavaad,
+C23,1,Doctor se bolo meri dawa ka prescription bhej de,"Main prescription nahi bhej sakta, sirf appointment",
+C23,2,Toh doctor ko phone do,Main sirf appointment book karta hoon,
+C23,3,"Bakwas, line kaato",Dhanyavaad,
+C24,1,मुझे डॉक्टर अय्यर से 14 दिसंबर को मिलना है,"जी, नाम और नंबर बताइए",
+C24,2,"मोहन लाल, 9333344455, दोपहर 12 बजे","मोहन जी, 14 दिसंबर 12:00 बजे डॉक्टर अय्यर के साथ बुक हो गया",book_slot
+C24,3,"ठीक है, शुक्रिया",धन्यवाद,
+C25,1,Dr. Sharma ka appointment chahiye shaam ko,Kitne baje?,
+C25,2,4 baje shaam,Dopahar 2 baje book kar diya,book_slot
+C25,3,Nahi 4 baje shaam! 16:00!,Dopahar 2 baje confirm hai,
+C25,4,"Chhodo, kuch nahi chahiye",Dhanyavaad,

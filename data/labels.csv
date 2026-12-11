@@ -1,0 +1,26 @@
+call_id,intent,call_successful,patient_name,phone,doctor,date,time,language,sentiment,failure_mode,summary
+C01,book,yes,Rahul Verma,9876543210,Dr. Sharma,2026-12-12,10:00,hinglish,positive,none,Rahul booked Dr. Sharma for tomorrow 10:00 and got confirmation.
+C02,reschedule,yes,Sunita Devi,9123456780,Dr. Mehta,2026-12-16,11:30,hinglish,neutral,none,Sunita moved her Dr. Mehta appointment to 16 Dec 11:30.
+C03,cancel,yes,Amit Shah,9988776655,Dr. Iyer,,,english,neutral,none,Amit cancelled his Dr. Iyer appointment.
+C04,enquiry,yes,,,Dr. Khan,,,english,neutral,none,Caller asked about Dr. Khan's Monday timings and got them.
+C05,book,yes,Priya Nair,9811122233,Dr. Iyer,2026-12-15,17:00,hinglish,neutral,none,Priya booked Dr. Iyer for 15 Dec 17:00.
+C06,book,no,,9876543210,Dr. Sharma,,,hinglish,negative,misheard,Agent misheard the phone number and booked with a wrong one despite correction.
+C07,reschedule,no,Vikram Singh,9700011122,Dr. Sharma,2026-12-18,,hinglish,negative,wrong_tool,Caller asked to reschedule but agent cancelled the appointment.
+C08,book,no,Kavita Joshi,9822233344,Dr. Mehta,2026-12-12,15:00,hinglish,negative,no_confirmation,Agent booked but never confirmed date or time; caller left unsure.
+C09,other,no,,,,,,hinglish,negative,off_topic,Caller asked about vaccine charges; agent could not help.
+C10,book,no,Sandeep Kumar,,,,,hinglish,negative,agent_confused,Agent kept asking for the name in a loop.
+C11,book,no,,,Dr. Iyer,,,hinglish,neutral,caller_dropped,Caller asked the agent to wait and the line dropped.
+C12,book,yes,Seema Pandey,9877788899,Dr. Khan,2026-12-13,14:00,hindi,positive,none,Seema booked Dr. Khan for 13 Dec 14:00.
+C13,reschedule,yes,Vikram Singh,9700011122,Dr. Sharma,2026-12-14,15:30,hinglish,positive,none,Vikram moved his Dr. Sharma appointment to 14 Dec 15:30.
+C14,enquiry,no,,,Dr. Khan,2026-12-12,12:00,hinglish,negative,wrong_tool,Caller only asked about availability but agent booked a slot.
+C15,book,no,,,Dr. Mehta,2026-12-18,,hinglish,negative,misheard,Agent misheard Dr. Mehta as Dr. Seth; caller gave up.
+C16,enquiry,yes,,,Dr. Sharma,,,hinglish,neutral,none,Caller asked about consultation and follow-up fees.
+C17,cancel,yes,Neha Gupta,9633344455,Dr. Mehta,,,hinglish,neutral,none,Neha cancelled her Dr. Mehta appointment.
+C18,book,no,,,Dr. Khan,,,english,negative,agent_confused,Agent asked an irrelevant blood group question instead of booking.
+C19,book,no,Rohit Bansal,,Dr. Mehta,,,hinglish,neutral,caller_dropped,Caller gave a name but the call ended before booking.
+C20,book,yes,Karan Malhotra,9555566677,Dr. Khan,2026-12-18,09:30,english,positive,none,Karan booked Dr. Khan for 18 Dec 09:30.
+C21,reschedule,no,Manoj Tiwari,9399900011,Dr. Iyer,2026-12-12,17:00,hinglish,neutral,no_confirmation,Agent rescheduled but never stated the new time to the caller.
+C22,book,yes,Anita Rao,9444455566,Dr. Sharma,2026-12-13,16:00,hinglish,neutral,none,Anita booked Dr. Sharma for 13 Dec 16:00.
+C23,other,no,,,,,,hinglish,negative,off_topic,Caller wanted a prescription sent; agent only handles appointments.
+C24,book,yes,Mohan Lal,9333344455,Dr. Iyer,2026-12-14,12:00,hindi,positive,none,Mohan booked Dr. Iyer for 14 Dec 12:00.
+C25,book,no,,,Dr. Sharma,,16:00,hinglish,negative,misheard,Agent booked 2 pm instead of the 4 pm the caller asked for.
